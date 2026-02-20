@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0A0A0A; /* Matches your app's dark theme */
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
